@@ -39,50 +39,37 @@ Go to **Setup → Users → Roles**. Role hierarchy is primarily designed for **
 | Point | Practical meaning |
 |---|---|
 | **Role hierarchy does not grant every permission** | It extends record-level access; the user still needs the required object permissions and field access. |
-| **Sibling roles are peers** | Users in the same role or parallel branches do not gain access to one another’s records just because of the hierarchy. |
-| **The hierarchy can differ from the HR org chart** | Design roles around data-visibility requirements; job title alone is not enough. |
-| **The custom-object setting has constraints** | `Grant Access Using Hierarchies` can be disabled for eligible custom objects, subject to relationship and configuration constraints. |
 
-## 3. Quick Flow
-
-```mermaid
-flowchart TD
-    A[User cannot see a record] --> B{Is the owner below the user in the hierarchy?}
-    B -->|Yes| C{Is hierarchy access enabled/applicable?}
-    C -->|Yes| D[Check object permissions and FLS]
-    C -->|No| E[Use Sharing Rule, Group, Team, or another sharing method]
-    B -->|No, peer/sibling| E
-    D --> F[Confirm effective access]
-    E --> F
 ```
 
-## 4. Interview Q&A
+# 🚀 Connect, Share & Follow for Complete Learning Materials
 
-**Q1. Can users in the same role see one another’s records?**  
-**Answer:** Not automatically. Peer access requires a Sharing Rule, Public Group, team, or another sharing mechanism.
+**Want to explore the complete material, detailed notes, practical examples, and additional learning resources?**
 
-**Q2. What is the primary purpose of role hierarchy?**  
-**Answer:** To allow managers and users higher in the hierarchy to access records owned by users below them, subject to object configuration and permissions.
+Let's connect and grow together! 🤝
 
-**Q3. Must the role hierarchy exactly match the company org chart?**  
-**Answer:** No. It should be designed around the business’s data-access requirements.
+I regularly share valuable learning materials, technical insights, practical knowledge, and resources designed to help you strengthen your skills and expand your understanding.
 
-**Q4. If the CEO is at the top of the role hierarchy, can the CEO automatically see every record in the org?**  
-**Answer:** The CEO can gain hierarchy-based access to records owned by users below them, but “every record in the org” depends on additional access paths, ownership situations, and object permissions. `View All Data` is a separate organization-wide permission.
+### 📚 Get Access to Complete Materials
+- 📖 **Detailed Notes:** Access comprehensive notes covering important concepts and topics.
+- 💡 **Practical Examples:** Learn through real-world scenarios, use cases, and hands-on examples.
+- 🛠️ **Technical Resources:** Explore useful tools, guides, and additional learning resources.
+- 🚀 **Continuous Learning:** Stay updated with new content, insights, and knowledge.
 
-**Q5. Does hierarchy access remove the need for object permissions or FLS?**  
-**Answer:** No. Record access, object permissions, and field-level security are separate layers.
+### 🤝 Let's Build a Learning Community
 
-## 5. Short Summary
+If you find this content useful, take a moment to:
 
-- Role hierarchy is designed around **data access**, not simply job titles.
-- Hierarchy-based access is mainly **vertical**; peers/siblings do not get automatic access.
-- Use Sharing Rules, Public Groups, Teams, or another suitable mechanism for peer access.
-- Object permissions and FLS are still required.
-- `Grant Access Using Hierarchies` can be configurable for eligible custom objects.
+- 🔗 **Connect with me** for access to complete learning materials and additional resources.
+- 📤 **Share** this content with friends, colleagues, and anyone who might benefit from it.
+- ❤️ **Follow me** to stay connected and receive updates on upcoming content and learning resources.
 
-## 6. Official References
+**Your support helps us share knowledge, learn together, and grow as a community.**
 
-- [Salesforce Help — Controlling Access Using Hierarchies](https://help.salesforce.com/s/articleView?id=sf.security_controlling_access_using_hierarchies.htm&language=en_US&type=5)
-- [Salesforce Help — Roles](https://help.salesforce.com/s/articleView?id=sf.admin_userprofiles.htm&language=en_US&type=5)
-- [Salesforce Architects — Platform Sharing Architecture](https://architect.salesforce.com/docs/architect/fundamentals/guide/platform-sharing-architecture.html)
+---
+
+### 🌟 Learn More. Share More. Grow Together.
+
+*Connect | Share | Follow | Keep Learning*
+
+---

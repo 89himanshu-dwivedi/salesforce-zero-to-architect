@@ -46,43 +46,36 @@ Options generally include `No Access`, `View`, and `Edit`. Available options can
 
 ## 3. Quick Flow
 
-```mermaid
-flowchart TD
-    A[User has access to a child record] --> B[Check standard parent implicit-sharing rule]
-    B --> C[Eligible parent Account: Read access may be granted]
-    D[User has Account access] --> E[Check Role child-access settings]
-    E --> F[Contact / Opportunity / Case: configured View or Edit access]
-    C --> G[Verify object permissions, FLS, and actual record access]
-    F --> G
 ```
 
-## 4. Interview Q&A
+# 🚀 Connect, Share & Follow for Complete Learning Materials
 
-**Q1. What is Implicit Sharing?**  
-**Answer:** It is built-in Salesforce record-access behaviour that can provide access to parent or child records through certain standard-object relationships.
+**Want to explore the complete material, detailed notes, practical examples, and additional learning resources?**
 
-**Q2. In which direction does parent implicit sharing work?**  
-**Answer:** Child to parent. Eligible access to a Contact, Opportunity, or Case can provide Read access to its related Account.
+Let's connect and grow together! 🤝
 
-**Q3. In which direction does child implicit sharing work?**  
-**Answer:** Parent to child. Account access can provide configured access to related Contacts, Opportunities, or Cases.
+I regularly share valuable learning materials, technical insights, practical knowledge, and resources designed to help you strengthen your skills and expand your understanding.
 
-**Q4. Can implicit sharing be completely disabled?**  
-**Answer:** The built-in implicit-sharing behaviour cannot be turned off as a whole. Some child-access settings can be configured through Roles.
+### 📚 Get Access to Complete Materials
+- 📖 **Detailed Notes:** Access comprehensive notes covering important concepts and topics.
+- 💡 **Practical Examples:** Learn through real-world scenarios, use cases, and hands-on examples.
+- 🛠️ **Technical Resources:** Explore useful tools, guides, and additional learning resources.
+- 🚀 **Continuous Learning:** Stay updated with new content, insights, and knowledge.
 
-**Q5. Does the same implicit sharing apply to custom objects?**  
-**Answer:** Do not assume standard-object implicit-sharing rules apply to custom objects. Verify the custom relationship and sharing configuration separately.
+### 🤝 Let's Build a Learning Community
 
-## 5. Short Summary
+If you find this content useful, take a moment to:
 
-- **Parent implicit:** access to a child record may provide Read access to its related parent Account.
-- **Child implicit:** Account access can provide related standard child-record access according to Role settings.
-- Child-access options can include `No Access`, `View`, and `Edit`.
-- The built-in behaviour cannot be disabled as a whole, though some child-access settings are configurable.
-- Continue to check object permissions and FLS.
+- 🔗 **Connect with me** for access to complete learning materials and additional resources.
+- 📤 **Share** this content with friends, colleagues, and anyone who might benefit from it.
+- ❤️ **Follow me** to stay connected and receive updates on upcoming content and learning resources.
 
-## 6. Official References
+**Your support helps us share knowledge, learn together, and grow as a community.**
 
-- [Salesforce Help — Implicit Sharing](https://help.salesforce.com/s/articleView?id=sf.security_sharing_implicit.htm&language=en_US&type=5)
-- [Salesforce Help — Controlling Access Using Hierarchies](https://help.salesforce.com/s/articleView?id=sf.security_controlling_access_using_hierarchies.htm&language=en_US&type=5)
-- [Salesforce Architects — Platform Sharing Architecture](https://architect.salesforce.com/docs/architect/fundamentals/guide/platform-sharing-architecture.html)
+---
+
+### 🌟 Learn More. Share More. Grow Together.
+
+*Connect | Share | Follow | Keep Learning*
+
+---

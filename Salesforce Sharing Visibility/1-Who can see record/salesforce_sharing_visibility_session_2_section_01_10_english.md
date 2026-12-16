@@ -60,47 +60,36 @@ Therefore, when Delete is selected, Salesforce can also select the required Read
 
 ## 3. Quick Flow
 
-```mermaid
-flowchart TD
-    A[User needs access] --> B[Profile: baseline permissions]
-    B --> C[Check object CRUD/CRED]
-    C --> D[Check Field-Level Security]
-    D --> E[Check record access: OWD, hierarchy, sharing]
-    E --> F[Check tab, app, record type, and page access]
-    F --> G[Grant extra permissions with Permission Set when suitable]
 ```
 
-## 4. Interview Q&A
+# 🚀 Connect, Share & Follow for Complete Learning Materials
 
-**Q1. What is the main difference between a Role and a Profile?**  
-**Answer:** A Profile defines what actions a user can perform (object/field/app permissions); Role hierarchy affects record visibility.
+**Want to explore the complete material, detailed notes, practical examples, and additional learning resources?**
 
-**Q2. Is a Role mandatory for every user?**  
-**Answer:** No. Role assignment can be optional. Every user must have one Profile.
+Let's connect and grow together! 🤝
 
-**Q3. Does making a tab visible grant object access?**  
-**Answer:** No. Tab visibility controls navigation; object permissions and record-level access are separate requirements.
+I regularly share valuable learning materials, technical insights, practical knowledge, and resources designed to help you strengthen your skills and expand your understanding.
 
-**Q4. Which permissions are required with `Delete`?**  
-**Answer:** Under Salesforce permission dependencies, Read and Edit may also be required/selected.
+### 📚 Get Access to Complete Materials
+- 📖 **Detailed Notes:** Access comprehensive notes covering important concepts and topics.
+- 💡 **Practical Examples:** Learn through real-world scenarios, use cases, and hands-on examples.
+- 🛠️ **Technical Resources:** Explore useful tools, guides, and additional learning resources.
+- 🚀 **Continuous Learning:** Stay updated with new content, insights, and knowledge.
 
-**Q5. How would you grant extra access instead of changing a standard profile?**  
-**Answer:** I would usually assign a Permission Set. I would consider cloning the standard profile when baseline profile settings need to differ.
+### 🤝 Let's Build a Learning Community
 
-**Q6. Can a Profile override OWD Private?**  
-**Answer:** Ordinary CRUD permissions cannot. `View All Records` / `Modify All Records` are object-level sharing exceptions; `View All Data` / `Modify All Data` are organization-wide exceptions.
+If you find this content useful, take a moment to:
 
-## 5. Short Summary
+- 🔗 **Connect with me** for access to complete learning materials and additional resources.
+- 📤 **Share** this content with friends, colleagues, and anyone who might benefit from it.
+- ❤️ **Follow me** to stay connected and receive updates on upcoming content and learning resources.
 
-- **Profile = baseline permissions; Role = hierarchy-based record visibility.**
-- Every user needs exactly one Profile; Role assignment can be optional.
-- CRED/CRUD = Create, Read, Edit/Update, Delete.
-- Tab visibility, object permissions, FLS, and record access are separate layers.
-- Permission Sets are usually preferred for extra access; clone a profile only when baseline settings must differ.
+**Your support helps us share knowledge, learn together, and grow as a community.**
 
-## 6. Official References
+---
 
-- [Salesforce Help — Profiles](https://help.salesforce.com/s/articleView?id=sf.users_profiles.htm&language=en_US&type=5)
-- [Salesforce Help — Object Permissions](https://help.salesforce.com/s/articleView?id=sf.users_profiles_object_perms.htm&language=en_US&type=5)
-- [Salesforce Help — Permission Sets](https://help.salesforce.com/s/articleView?id=sf.perm_sets_overview.htm&language=en_US&type=5)
-- [Salesforce Architects — Platform Sharing Architecture](https://architect.salesforce.com/docs/architect/fundamentals/guide/platform-sharing-architecture.html)
+### 🌟 Learn More. Share More. Grow Together.
+
+*Connect | Share | Follow | Keep Learning*
+
+---
