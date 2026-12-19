@@ -134,49 +134,36 @@ Especially the 90-minute duration and 68% passing score; the current official Ar
 
 ## Your Original Content — Preserved
 
-# Designer Level Deep Dive — Licenses, OWD ki Asli Definition aur "Profile vs OWD mein Boss Kaun?" (Real Project Debates)
+---
 
-Ye session ek **group-learning** style deep dive hai jahan focus sirf "setup kaise karein" par nahi, balki **"ye setting hai kyun, kab lagao, kab bilkul mat lagao, aur lagane ke baad backend mein kya hota hai"** par hai. Ismein **Sharing & Visibility Designer** exam ka structure, **declarative sharing** ki foundation (Licenses → OWD → Profile → Permission Set), aur sabse important sawaal — **OWD aur Profile ladein to jeetega kaun?** — sab detail mein cover hai, plus real projects se aaye hue debates aur trade-offs.
+# 🚀 Connect, Share & Follow for Complete Learning Materials
 
-**Sharing & Visibility DesignerDeclarative SharingOWDProfiles & Perm SetsSession 1**
+**Want to explore the complete material, detailed notes, practical examples, and additional learning resources?**
 
-## 02.1Sharing & Visibility Designer Exam ka Blueprint — Kiske Liye, Kitne Marks, Kahan Focus
+Let's connect and grow together! 🤝
 
-### Ye certification kiske liye hai?
+I regularly share valuable learning materials, technical insights, practical knowledge, and resources designed to help you strengthen your skills and expand your understanding.
 
-Ye exam **basics sikhane ke liye nahi** hai. Ye un logon ke liye hai jo:
+### 📚 Get Access to Complete Materials
+- 📖 **Detailed Notes:** Access comprehensive notes covering important concepts and topics.
+- 💡 **Practical Examples:** Learn through real-world scenarios, use cases, and hands-on examples.
+- 🛠️ **Technical Resources:** Explore useful tools, guides, and additional learning resources.
+- 🚀 **Continuous Learning:** Stay updated with new content, insights, and knowledge.
 
-**ArchitectSolution DesignerSenior / Advanced AdminConsultant**
+### 🤝 Let's Build a Learning Community
 
-Yaani wo log jo Salesforce application ko **maintain** karte hain aur saath hi **recommendations + industry guidelines** dete hain.
+If you find this content useful, take a moment to:
 
-### Exam Facts
+- 🔗 **Connect with me** for access to complete learning materials and additional resources.
+- 📤 **Share** this content with friends, colleagues, and anyone who might benefit from it.
+- ❤️ **Follow me** to stay connected and receive updates on upcoming content and learning resources.
 
-| Item | Detail |
-|---|---|
-| Questions | 60 multiple choice (kuch mein multi-select, kuch true/false) |
-| Time | ~90 minutes → roughly 1–1.5 min per question |
-| Passing Score | 68% |
-| Cost | $400 USD (retake ~$200) |
+**Your support helps us share knowledge, learn together, and grow as a community.**
 
-💰 Retake mehnga hai — isliye "shortcut/dump" approach se nahi, **concept clarity** se jao.
+---
 
-### Weightage — Yahin sabse bada clue hai
+### 🌟 Learn More. Share More. Grow Together.
 
-1. **Declarative Sharing — 67%**  
-   Bina code ke sharing: OWD, roles, sharing rules, teams, groups, communities
-2. **Programmatic Sharing — 25%**  
-   Apex managed sharing, share objects, code se access dena
-3. **Performance & Scale — 8%**  
-   Sharing model ka system performance par asar, recalculation, data skew
+*Connect | Share | Follow | Keep Learning*
 
-Passing score **68%** hai aur **Declarative Sharing akela 67%** hai. Matlab: agar declarative part solid hai, aap passing line ke bilkul kinare pahunch jaate ho. **Yahi highest ROI area hai.**
-
-### Group learning approach — kyun important hai
-
-Standard Salesforce material sirf "how to configure" batata hai. Designer level par sawal aate hain:
-
-- **Kyun** ye setting exist karti hai?
-- **Kab** lagani chahiye aur **kab bilkul nahi**?
-- Laga di to **backend mein kya hota hai** (share tables, recalculation, locking)?
-- Isse **system performance / future roadmap** par kya asar padega?
+---
