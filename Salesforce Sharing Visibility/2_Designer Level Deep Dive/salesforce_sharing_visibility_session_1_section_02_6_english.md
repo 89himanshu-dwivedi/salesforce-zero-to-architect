@@ -81,51 +81,18 @@ Before approving broad Campaign access, ask:
 
 ## 6. Salesforce Current Status — 2026
 
-| Status / update | What it means | Practical admin impact |
-|---|---|---|
-| Current Salesforce Help continues to describe OWD as the baseline record-access model, with available values dependent on the object. | The same value cannot be assumed to exist for every standard or custom object. | Verify the exact options shown for each object in Sharing Settings. |
-| Master-detail detail records inherit access from the master and do not have independent OWD settings. | Controlled access is a relationship behavior, not a normal independent baseline on the detail object. | Review parent sharing and relationship design when debugging detail-record visibility. |
-| Salesforce documents `Public Full Access` as a Campaign-specific sharing setting. | It is not a general-purpose OWD option for every object. | Treat it as an exception requiring business justification and testing. |
-| **No specific 2026 release change to these core OWD values was verified in the official references checked for this section.** | This section records documented behavior rather than inventing a release update. | Check current object-specific help and release notes before changing a production sharing model. |
+### 🤝 Let's Build a Learning Community
 
-## 7. Interview Q&A
+If you find this content useful, take a moment to:
 
-**Q1. Which OWD value is the safest starting point when some users must not see all records?**  
-Usually `Private`, where supported, followed by deliberate sharing grants. Also audit hierarchy, broad permissions, implicit access, and other access paths.
+- 🔗 **Connect with me** for access to complete learning materials and additional resources.
+- 📤 **Share** this content with friends, colleagues, and anyone who might benefit from it.
+- ❤️ **Follow me** to stay connected and receive updates on upcoming content and learning resources.
 
-**Q2. Does Public Read Only allow users to edit records?**  
-No. It grants record visibility to users who have object Read permission; Edit still requires the relevant object permission and record-level access.
+**Your support helps us share knowledge, learn together, and grow as a community.**
 
-**Q3. Which objects support Public Read/Write/Transfer?**  
-This value is available only for supported objects, commonly Lead and Case. Confirm the current options for the exact object in Setup.
+---
 
-**Q4. What is special about Public Full Access?**  
-It is a special Campaign sharing setting that can provide broad view, edit, transfer, and delete access, subject to object permissions and platform behavior. It is not a universal OWD value.
+### 🌟 Learn More. Share More. Grow Together.
 
-**Q5. Why does a master-detail detail object not have its own OWD?**  
-Its access is inherited from the master record, so there is no independent OWD baseline for that detail object.
-
-**Q6. If Contact is Controlled by Parent, what should be checked when Contact visibility is wrong?**  
-Check the relevant Account access and the Contact-to-Account relationship/configuration, along with object permissions and other security controls.
-
-**Q7. Does Controlled by Parent always mean no share record exists for every supported standard object?**  
-Do not generalize that internal implementation across all standard-object scenarios. For master-detail detail records, access is inherited from the master; verify object-specific behavior for standard relationships.
-
-## 8. Summary
-
-- OWD values are object-specific; verify supported options in Setup.
-- `Private` is a strong starting baseline when not everyone should see every record.
-- `Public Read Only` broadens visibility, not edit rights.
-- `Public Read/Write/Transfer` is limited to supported objects such as Lead and Case.
-- `Public Full Access` is Campaign-specific and exceptionally broad.
-- Controlled-by-parent access is inherited; for master-detail detail records there is no independent OWD.
-- OWD does not replace object permissions, field security, or a full effective-access review.
-
-## 9. Official References
-
-1. [Salesforce Help — Organization-Wide Defaults](https://help.salesforce.com/s/articleView?id=sf.security_sharing_owd_about.htm&language=en_US&type=5)
-2. [Salesforce Help — Sharing Settings](https://help.salesforce.com/s/articleView?id=sf.security_sharing_settings.htm&language=en_US&type=5)
-3. [Salesforce Help — Master-Detail Relationships](https://help.salesforce.com/s/articleView?id=sf.relationships_considerations.htm&language=en_US&type=5)
-4. [Salesforce Help — Campaign Sharing](https://help.salesforce.com/s/articleView?id=sf.campaigns_sharing.htm&language=en_US&type=5)
-5. [Salesforce Architects — Platform Sharing Architecture](https://architect.salesforce.com/docs/architect/fundamentals/guide/platform-sharing-architecture.html)
-6. [Salesforce Help — Object Permissions](https://help.salesforce.com/s/articleView?id=sf.permissions_object_perms.htm&language=en_US&type=5)
+*Connect | Share | Follow | Keep Learning*
