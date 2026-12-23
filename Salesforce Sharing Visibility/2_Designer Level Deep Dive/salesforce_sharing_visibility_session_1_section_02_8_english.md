@@ -75,83 +75,18 @@ This is a practical estimate in the original notes, not an official Salesforce s
 
 ---
 
-## 4. Decision Flow (Mermaid)
+### 🤝 Let's Build a Learning Community
 
-```mermaid
-flowchart TD
-    A[Choose access model] --> B{Price Book or User?}
-    B -->|Price Book| C{Who needs access?}
-    C -->|Everyone can use| D[Use]
-    C -->|View/report only by default| E[View Only]
-    C -->|Only selected regions or teams| F[No Access baseline + selective sharing]
-    F --> G[Audit Edit on Price Books]
-    B -->|User| H{Must users see the directory?}
-    H -->|Normal internal assignment and search| I[Public Read Only]
-    H -->|Directory must be restricted| J[Private + explicit access design]
-    I --> K[Check external OWD and View All Users]
-    J --> K
-```
+If you find this content useful, take a moment to:
+
+- 🔗 **Connect with me** for access to complete learning materials and additional resources.
+- 📤 **Share** this content with friends, colleagues, and anyone who might benefit from it.
+- ❤️ **Follow me** to stay connected and receive updates on upcoming content and learning resources.
+
+**Your support helps us share knowledge, learn together, and grow as a community.**
 
 ---
 
-## 5. Interview Q&A / Exam Traps
+### 🌟 Learn More. Share More. Grow Together.
 
-**Q1. What are the special Price Book OWD levels?**  
-`Use`, `View Only`, and `No Access`.
-
-**Q2. How would you restrict price books by region in a multi-country organization?**  
-Use `No Access` as the baseline and selectively share the required price books with authorized users/groups/roles/territories. Also audit `Edit on Price Books`, which can grant access to all price books.
-
-**Q3. Does `View Only` mean users cannot report on price books?**  
-No. Official Help says users can view and report on price books. Adding products to Opportunities may require the relevant Opportunity Edit permission or manually granted `Use` access.
-
-**Q4. What can happen if User OWD is set to `Private`?**  
-Users may not be able to find other users in search/lookups unless access is available. Assignment, ownership-change, and team workflows can be affected.
-
-**Q5. Does `Public Read Only` mean every user has access to everything in Salesforce?**  
-No. It controls visibility/read access for User records; it is not blanket object, field, or system permission. Other permissions and external sharing controls still matter.
-
-**Q6. Is `No Access` Price Book OWD enough by itself?**  
-Not necessarily. Check `Edit on Price Books`; Salesforce Help warns that this permission can grant access to all price books regardless of OWD.
-
-**Q7. Is “90% of organizations use Public Read Only” an official Salesforce statistic?**  
-No. It is a practical estimate from the source notes, not a verified official statistic.
-
----
-
-## 6. Practical Admin Checklist
-
-- [ ] Create a business/region matrix for Price Book access.
-- [ ] Choose `No Access`, `View Only`, or `Use` according to the business requirement.
-- [ ] Audit `Edit on Price Books` in profiles and permission sets.
-- [ ] Test authorized and unauthorized Price Books with representative users.
-- [ ] Review internal and external User OWD separately.
-- [ ] Review `View All Users` and `Manage Users` permissions using least privilege.
-- [ ] Test user lookup, assignment, ownership changes, and team workflows.
-- [ ] Validate tenant-isolation and privacy requirements for external/community scenarios.
-
----
-
-## 7. Summary
-
-- **Price Book:** `Use` = view and use on Opportunities; `View Only` = view/report; `No Access` = hidden by default, selectively share as needed.
-- **Price Book security gotcha:** `Edit on Price Books` can expose all price books regardless of OWD.
-- **User:** `Public Read Only` supports common internal directory/search/assignment workflows; `Private` is appropriate when user-record visibility must be restricted.
-- **Do not treat “90%” as a universal rule.** Decide based on privacy, external access, and least privilege.
-
-## 8. Official References
-
-1. [Salesforce Help — Organization-Wide Default Access Settings](https://help.salesforce.com/s/articleView?id=sharing_model_fields.htm&language=en_US&type=5)
-2. [Salesforce Help — User Sharing Considerations](https://help.salesforce.com/s/articleView?id=security_sharing_users_concept.htm&language=en_US&type=0)
-3. [Salesforce Help — Set the Org-Wide Sharing Defaults for User Records](https://help.salesforce.com/s/articleView?id=platform.security_sharing_owd_users.htm&language=en_US&type=5)
-4. [Salesforce Help — Users Can See Price Books They Don't Have Access To (published June 21, 2026)](https://help.salesforce.com/s/articleView?id=000386177&language=en_US&type=1)
-5. [Salesforce Trailhead — Control Access to Price Books and Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/control-access-price-books-products)
-
-## 9. No-Skip Checklist
-
-- [x] Original Price Book access table retained.
-- [x] Original multi-country design pattern retained.
-- [x] Original User Object access table retained.
-- [x] Original Private side-effect and “~90%” statement retained and clearly qualified.
-- [x] 2026 status table included.
-- [x] Practical recommendations, interview Q&A, checklist, and official sources added separately.
+*Connect | Share | Follow | Keep Learning*
